@@ -1,0 +1,8 @@
+M01;Martillo;85.5;20;0
+M02;Pinzas;60.0;15;0
+E01;Taladro;750.0;5;110
+123;martillo;124.0;5;0
+qw;machete;160.0;3;0
+qe;pinza;170.0;11;0
+er;Machete;100.0;0;0
+1234;pinzaelectrica;250.0;20;110
